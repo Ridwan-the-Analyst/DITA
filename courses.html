@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Innovation & Technology Academy - Courses</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎓%3C/text%3E%3C/svg%3E">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-900 min-h-screen">
+    <!-- Skip to main content link for accessibility -->
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-0 focus:left-0 bg-blue-600 text-white px-4 py-2 rounded-br-lg">Skip to main content</a>
+
+    <header class="bg-white shadow-md">
+        <nav class="container mx-auto px-4 py-4" role="navigation" aria-label="Main navigation">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-3">
+                    <img src="img/DITA_Logo.png" alt="Digital Innovation & Technology Academy Logo" class="w-32 h-32 rounded-full">
+                    <h1 class="text-xl md:text-2xl font-bold text-blue-600">Digital Innovation & Technology Academy</h1>
+                </div>
+                <div class="hidden md:flex items-center space-x-6">
+                    <ul class="flex space-x-6">
+                        <li><a href="index.html" class="text-gray-700 hover:text-blue-600 focus:text-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600 rounded">Home</a></li>
+                        <li><a href="courses.html" class="text-gray-700 hover:text-blue-600 focus:text-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600 rounded" aria-current="page">Courses</a></li>
+                        <li><a href="about.html" class="text-gray-700 hover:text-blue-600 focus:text-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600 rounded">About</a></li>
+                        <li><a href="contact.html" class="text-gray-700 hover:text-blue-600 focus:text-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600 rounded">Contact</a></li>
+                    </ul>
+                    <a href="#" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 focus:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-600 focus:ring-offset-2 transition duration-300">Enroll Now</a>
+                </div>
+                <!-- Mobile menu button -->
+                <button class="md:hidden text-gray-700 focus:outline-none focus:ring-2 focus:ring-blue-600 rounded" id="mobile-menu-button" aria-expanded="false" aria-label="Toggle mobile menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            <!-- Mobile menu -->
+            <div class="md:hidden mt-4 hidden" id="mobile-menu" aria-hidden="true">
+                <ul class="flex flex-col space-y-2">
+                    <li><a href="index.html" class="block text-gray-700 hover:text-blue-600 focus:text-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600 rounded py-2">Home</a></li>
+                    <li><a href="courses.html" class="block text-gray-700 hover:text-blue-600 focus:text-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600 rounded py-2" aria-current="page">Courses</a></li>
+                    <li><a href="about.html" class="block text-gray-700 hover:text-blue-600 focus:text-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600 rounded py-2">About</a></li>
+                    <li><a href="contact.html" class="block text-gray-700 hover:text-blue-600 focus:text-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600 rounded py-2">Contact</a></li>
+                </ul>
+                <a href="#" class="block bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 focus:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-600 focus:ring-offset-2 mt-4 text-center transition duration-300">Enroll Now</a>
+            </div>
+        </nav>
+    </header>
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+    <main id="main-content" class="container mx-auto px-4 py-16">
+        <!-- Hero Section -->
+        <section class="text-center mb-16">
+            <h1 class="text-4xl md:text-5xl font-bold text-slate-800 mb-6">Our Data Analytics & Business Intelligence Programs</h1>
+            <p class="text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">Choose from our comprehensive courses designed to transform you into a skilled data professional. Each program combines theoretical knowledge with practical, real-world applications.</p>
+        </section>
+
+        <!-- Courses Grid -->
+        <section class="mb-16">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
+                <!-- Data Analysis & Business Intelligence Course -->
+                <article class="group bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border border-slate-100 overflow-hidden">
+                    <div class="bg-gradient-to-r from-blue-600 to-indigo-700 p-8 text-white">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="bg-white/20 backdrop-blur-sm rounded-xl p-3">
+                                <span class="text-3xl">📊</span>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-2xl font-bold">$2,500</div>
+                                <div class="text-blue-100 text-sm">Complete Program</div>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Data Analysis & Business Intelligence</h3>
+                        <p class="text-blue-100 leading-relaxed">Master the complete data analytics workflow from raw data to actionable business insights.</p>
+                    </div>
+
+                    <div class="p-8">
+                        <p class="text-slate-600 mb-6 leading-relaxed">A comprehensive, job-ready program focused on analyzing business data, writing complex SQL queries, and building interactive Power BI dashboards enhanced with AI tools.</p>
+
+                        <div class="space-y-4 mb-8">
+                            <div class="flex items-center">
+                                <div class="bg-blue-100 rounded-lg p-2 mr-4">
+                                    <svg class="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <span class="font-semibold text-slate-800">Tools:</span>
+                                    <span class="text-slate-600 ml-2">Excel, SQL, Power BI, AI-assisted analytics</span>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="bg-emerald-100 rounded-lg p-2 mr-4">
+                                    <svg class="w-5 h-5 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <span class="font-semibold text-slate-800">Duration:</span>
+                                    <span class="text-slate-600 ml-2">10–12 weeks</span>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="bg-purple-100 rounded-lg p-2 mr-4">
+                                    <svg class="w-5 h-5 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <span class="font-semibold text-slate-800">Format:</span>
+                                    <span class="text-slate-600 ml-2">Live Online Classes</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <a href="course-card.html" class="flex-1 bg-slate-100 text-slate-700 px-6 py-3 rounded-xl font-semibold hover:bg-slate-200 transition duration-300 text-center">Learn More</a>
+                            <a href="enrollment.html" class="flex-1 bg-gradient-to-r from-blue-600 to-blue-700 text-white px-6 py-3 rounded-xl font-semibold hover:from-blue-700 hover:to-blue-800 transition duration-300 text-center">Enroll Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Python for Data Analysis Course -->
+                <article class="group bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border border-slate-100 overflow-hidden">
+                    <div class="bg-gradient-to-r from-emerald-600 to-green-700 p-8 text-white">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="bg-white/20 backdrop-blur-sm rounded-xl p-3">
+                                <span class="text-3xl">🐍</span>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-2xl font-bold">$2,500</div>
+                                <div class="text-emerald-100 text-sm">Complete Program</div>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Python for Data Analysis</h3>
+                        <p class="text-emerald-100 leading-relaxed">Unlock the power of Python for comprehensive data analysis and automation.</p>
+                    </div>
+
+                    <div class="p-8">
+                        <p class="text-slate-600 mb-6 leading-relaxed">A hands-on course teaching Python for data cleaning, analysis, visualization, and automation using industry-standard libraries and best practices.</p>
+
+                        <div class="space-y-4 mb-8">
+                            <div class="flex items-center">
+                                <div class="bg-emerald-100 rounded-lg p-2 mr-4">
+                                    <svg class="w-5 h-5 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <span class="font-semibold text-slate-800">Tools:</span>
+                                    <span class="text-slate-600 ml-2">Python, Pandas, NumPy, Matplotlib, Seaborn</span>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="bg-blue-100 rounded-lg p-2 mr-4">
+                                    <svg class="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <span class="font-semibold text-slate-800">Duration:</span>
+                                    <span class="text-slate-600 ml-2">10–12 weeks</span>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="bg-purple-100 rounded-lg p-2 mr-4">
+                                    <svg class="w-5 h-5 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <span class="font-semibold text-slate-800">Format:</span>
+                                    <span class="text-slate-600 ml-2">Live Online Classes</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <a href="python-course-card.html" class="flex-1 bg-slate-100 text-slate-700 px-6 py-3 rounded-xl font-semibold hover:bg-slate-200 transition duration-300 text-center">Learn More</a>
+                            <a href="enrollment.html" class="flex-1 bg-gradient-to-r from-emerald-600 to-green-700 text-white px-6 py-3 rounded-xl font-semibold hover:from-emerald-700 hover:to-green-800 transition duration-300 text-center">Enroll Now</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Why Choose Our Courses Section -->
+        <section class="mb-16">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-800 mb-4">Why Choose Our Courses?</h2>
+                <p class="text-lg text-slate-600 max-w-2xl mx-auto">Designed by industry experts with your career success in mind</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="text-center">
+                    <div class="bg-gradient-to-br from-blue-500 to-blue-600 rounded-2xl w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-800 mb-2">Expert Instructors</h3>
+                    <p class="text-slate-600">Learn from professionals with 5+ years of industry experience</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-gradient-to-br from-emerald-500 to-emerald-600 rounded-2xl w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-800 mb-2">Portfolio Projects</h3>
+                    <p class="text-slate-600">Build a professional portfolio with real-world projects</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-gradient-to-br from-purple-500 to-purple-600 rounded-2xl w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-800 mb-2">Job-Ready Skills</h3>
+                    <p class="text-slate-600">Master in-demand tools and techniques used by top companies</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-gradient-to-br from-indigo-500 to-indigo-600 rounded-2xl w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192L5.636 18.364M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-800 mb-2">Career Support</h3>
+                    <p class="text-slate-600">Get personalized guidance and job placement assistance</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="text-center bg-gradient-to-r from-slate-800 to-slate-900 text-white rounded-2xl p-12">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Ready to Start Your Data Career?</h2>
+            <p class="text-xl text-slate-300 mb-8 max-w-2xl mx-auto">Join thousands of successful graduates who have transformed their careers with our comprehensive data analytics training.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="enrollment.html" class="bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white px-8 py-4 rounded-xl font-semibold text-lg transition duration-300 transform hover:scale-105 shadow-xl">
+                    Enroll Today
+                </a>
+                <a href="contact.html" class="bg-white/10 backdrop-blur-sm border-2 border-white/30 text-white hover:bg-white hover:text-slate-900 px-8 py-4 rounded-xl font-semibold text-lg transition duration-300 transform hover:scale-105">
+                    Schedule Consultation
+                </a>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-gray-800 text-white py-4">
+        <div class="container mx-auto px-4 text-center">
+            <div class="flex items-center justify-center mb-2">
+                <div class="bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center mr-2">
+                    <span class="text-white text-xs">🎓</span>
+                </div>
+                <p>&copy; 2023 Digital Innovation & Technology Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/2347066455201?text=Hello%2C%20I%E2%80%99d%20like%20more%20information%20about%20the%20Digital%20Innovation%20%26%20Technology%20Academy%20courses." target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 bg-green-600 hover:bg-green-700 text-white rounded-full w-14 h-14 flex items-center justify-center shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-110 z-50" aria-label="Chat on WhatsApp">
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
+        </svg>
+    </a>
+</body>
+</html>
